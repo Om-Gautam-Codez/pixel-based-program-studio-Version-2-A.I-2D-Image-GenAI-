@@ -1,0 +1,1 @@
+export const VISUAL_SPEC_VERSION = '1.0' as const;

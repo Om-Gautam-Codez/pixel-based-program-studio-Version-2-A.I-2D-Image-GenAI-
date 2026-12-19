@@ -1,0 +1,26 @@
+appId: com.pixelprogramstudio.app
+productName: Pixel Program Studio
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - out/**/*
+  - resources/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: resources/icons/icon.ico
+mac:
+  target: [dmg]
+  icon: resources/icons/icon.icns
+linux:
+  target: [AppImage]
+  icon: resources/icons/icon.png
+  category: Graphics
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
